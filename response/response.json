@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the daily API limit for free accounts?",
+    "answer": "The daily API limit for free accounts is 1000 requests per day."
+  },
+  {
+    "question": "I cannot log into my account, what should I do?",
+    "answer": "If you cannot log into your account, use the 'Recover Account' option. You may need to verify your identity via email or two-factor authentication (2FA)."
+  },
+  {
+    "question": "My password stopped working suddenly.",
+    "answer": "Your account may be locked due to 5 failed login attempts. Wait 15 minutes or reset your password to regain access."
+  },
+  {
+    "question": "How do I reset my password?",
+    "answer": "To reset your password, click 'Forgot Password' at login, and you will receive a reset link via email."
+  },
+  {
+    "question": "Where can I generate an API key? ",
+    "answer": "You can generate an API key in Account Settings under Developer Tools."
+  }
+]
