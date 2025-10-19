@@ -19,7 +19,7 @@
    ```
 
 3. **Set up environment variables**
-   Create a .env file and add the following info: 
+Create a .env file and add the following info: 
 
 ```bash
 MISTRAL_API_KEY=your_mistral_api_key_here
@@ -46,13 +46,13 @@ python main.py
 
 # Option 2: Using fastapi dev
 fastapi dev fast_api.py
-
+```
 
 ### 3. Test the API
 
 
 By directly openeing the following in your browser : 
-http://ocalhost:8000/ask?query=%20my%20password%20stopped%20working 
+http://localhost:8000/ask?query=%20my%20password%20stopped%20working 
 
 Or test with curl:
 ```bash
